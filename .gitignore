@@ -1,0 +1,25 @@
+# 키·비밀값
+*.pem
+# 앱 빌드에 필요한 공개키는 포함
+!app/app/src/main/res/raw/rsa_public.pem
+*.key
+.env
+
+# 실행 중 생성되는 데이터·로그
+*.csv
+*.db
+*.sqlite
+auth_state.json
+fw_config.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 대용량 미디어
+*.mp4
+
+# 빌드된 앱 (Releases에 첨부)
+*.apk
