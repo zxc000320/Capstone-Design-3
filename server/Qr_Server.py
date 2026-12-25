@@ -10,7 +10,7 @@ app = Flask(__name__)
 CSV_FILE = 'test_memory.csv'
 BALANCE_FILE = 'bank_balance.csv'
 LOG_FILE = 'server_log.csv'
-HMAC_SECRET = b"CHANGE_ME_HMAC_SECRET"  # 직접 정한 HMAC 비밀키로 바꾸세요 (POS 앱과 동일해야 함)
+HMAC_SECRET = b"CHANGE_ME_HMAC_SECRET"  # 직접 정한 HMAC 비밀키로 바꾸세요 (앱 CryptoUtils.kt와 동일해야 함)
 
 # 개인키 로딩
 with open("private.pem", "rb") as f:

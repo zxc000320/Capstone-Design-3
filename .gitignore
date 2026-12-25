@@ -1,0 +1,31 @@
+# ── 키·비밀값 (저장소에 올리지 않음) ──
+*.pem
+*.key
+.env
+keys.zip
+# 앱 빌드에 필요한 공개키는 포함
+!app/app/src/main/res/raw/rsa_public.pem
+
+# ── 실행 중 생성되는 데이터·로그 ──
+*.csv
+*.db
+*.sqlite
+log.txt
+auth_state.json
+fw_config.json
+
+# ── Python ──
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ── Java 빌드 결과물 (crypto-lab) ──
+*.class
+# 실험 코드용 org.json 라이브러리 (README의 링크에서 내려받기)
+crypto-lab/**/*.jar
+
+# ── 압축 백업본·빌드된 앱·대용량 미디어 ──
+*.zip
+*.apk
+*.mp4
