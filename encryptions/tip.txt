@@ -1,0 +1,12 @@
+https://repo1.maven.org/maven2/org/json/json/20230227/json-20230227.jar
+json-20230227.jar 설치주소소
+
+javac -cp ".;encryptions/json-20230227.jar" Main.java encryptions/test_encryption.java
+컴파일 명령어
+
+java -cp ".;encryptions/json-20230227.jar" Main
+실행 명령어
+
+javac -cp ".;encryptions/json-20230227.jar" Main.java encryptions/test_encryption.java 
+java -cp ".;encryptions/json-20230227.jar" Main
+한 줄 자동화
