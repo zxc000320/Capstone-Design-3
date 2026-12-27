@@ -190,6 +190,7 @@ python firewall/firewall_manager.py --role serverpc --apply             # 구성
 ## 한계와 개선할 점
 
 - 앱의 `NetworkClient.kt`는 실습 편의상 서버 인증서를 검증하지 않고 모든 인증서를 신뢰하도록 되어 있습니다. HTTPS를 쓰더라도 중간자 공격(MITM)을 막으려면 인증서 고정(Certificate Pinning) 등을 적용해야 합니다.
+- 방화벽 관리자는 서버 PC의 8080 포트(`PORT_FLASK`)만 허용하지만, `server/Qr_Server.py`는 80 포트로 실행됩니다. 함께 실습하려면 둘 중 한쪽 포트를 맞춰야 합니다.
 - `server/`는 잔액 데이터를 DB가 아닌 CSV에 저장합니다. 동시에 요청이 들어오면 파일 충돌이 날 수 있습니다.
 - 결제 번호가 0~255 범위의 난수라서 중복되거나 추측될 수 있습니다.
 - `server/`는 HMAC 계산에 타임스탬프를 넣지 않습니다. 그래서 재전송 공격에 취약합니다.
