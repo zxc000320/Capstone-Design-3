@@ -6,6 +6,12 @@ QR 기반 모바일 결제·송금 서비스를 직접 만들고, 여기에 보�
 결제 데이터가 오가는 통신 구간을 **AES·RSA 하이브리드 암호화와 HMAC**으로 보호했습니다.
 관련 법제(개인정보보호법, 정보통신망법, 전자금융거래법, 전자금융감독규정)에서 보안 요구사항을 도출해 **2차 인증, 로그인 제한, 방화벽 기반 접근통제, 망분리**까지 서비스 전체에 적용했습니다.
 
+## 시연 영상 (2학기)
+
+[![2학기 시연 영상](https://img.youtube.com/vi/eVUZjNDkcmc/hqdefault.jpg)](https://youtu.be/eVUZjNDkcmc)
+
+2학기 최종 결과물(QR 송금 앱과 서버 연동) 시연 영상입니다. 1학기 시연 영상은 보관본을 찾지 못해 포함하지 않았습니다.
+
 ## 앱 다운로드 및 설치
 
 [**⬇ PAY_APP.apk 다운로드 (최신 릴리스)**](https://github.com/zxc000320/Capstone-Design-3/releases/latest/download/PAY_APP.apk)
